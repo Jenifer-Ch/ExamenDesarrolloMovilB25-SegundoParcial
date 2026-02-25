@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "543351580918",
+    "project_id": "exam-ventas-libros-chimborazo",
+    "storage_bucket": "exam-ventas-libros-chimborazo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:543351580918:android:e410d6100e4d3e004524d7",
+        "android_client_info": {
+          "package_name": "com.teclemas.examensegundoparcial"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaQ34Iy0u2wPnX5M0Rv3_xDx-v_B4HlsE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
